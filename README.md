@@ -1,32 +1,73 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# e-Comm
 
-Currently, two official plugins are available:
+A modern full-stack e-commerce platform designed to provide
+a responsive, secure, and scalable online shopping experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Status
 
-## React Compiler
+Under active development.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technology Stack
 
-## Expanding the Oxlint configuration
+### Frontend
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS (planned)
+- Lucide React (planned)
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+### Backend (Planned)
+- Node.js
+- Express.js
+- REST API
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+### Database (Planned)
+- Supabase
+- PostgreSQL
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Development Tools
+- Git
+- GitHub
+- Visual Studio Code
+- Oxlint
+
+## Planned Features
+
+- Responsive customer storefront
+- User authentication
+- Product and category management
+- Product search and filtering
+- Shopping cart
+- Wishlist
+- Checkout
+- Order management
+- Admin dashboard
+- Inventory management
+- Role-based access control
+
+## Getting Started
+
+Clone the repository:
+
+    git clone https://github.com/Afrithkhan3/e-Comm.git
+
+Navigate to the project:
+
+    cd e-Comm
+
+Install dependencies:
+
+    npm install
+
+Start the development server:
+
+    npm run dev
+
+## Author
+
+Mohamed Afrith Khan
+
+## Version
+
+0.1.0 - Initial Development
